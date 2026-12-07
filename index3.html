@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+    body{background-color: rgb(18,18,18);}
+    .que{font-size: 38px;}
+    .custom-border{ border: 2px solid rgb(81, 81, 81);}
+    .p2{margin-top: 30px;}
+</style>
+
+<body>
+    <h1 class="heading2"> A Few More Questions</h1>
+    <p class="p1">Answer carefully.</p>
+
+     <!-- questions-->
+    <p class="que"><span class="custom-border" id="question" value="Is Xor Cipher?">Is Xor Cipher?</span></p>
+    <div id="yesvno">
+        <form>
+            <!-- Good button-->
+            <input type="button"
+            value="GOOD"
+            name="Bt1"
+            id="Bt1"
+            style="background-color: darkseagreen;
+            margin-left: 40%;
+            font-family: cursive;
+            ">
+
+            <input type="button"
+            value="BAD"
+            name="Bt2"
+            id="Bt2"
+            style="background-color: rgb(188, 143, 143);
+            margin-left: 3%;
+            font-family: cursive;"
+            onclick="verify1()">
+            
+            <!-- MIS button-->
+            <input type="button"
+            value="MISUNDERSTOOD"
+            name="Bt3"
+            id="Bt3"
+            style="background-color: rgb(188, 183, 143);
+            margin-left: 2%;
+            font-family: cursive;"
+            onclick="verify2()">
+        </form>
+    </div>
+
+ <script>
+    const questions = ["Is Xor Cipher?", "Is Base64?", "Is Rot13?"];
+    const answers   = ["Bt1", "Bt2", "Bt3"];   
+
+    let current = 0;
+    const ques = document.getElementById('question');
+    ques.textContent = questions[current];
+
+    ["Bt1", "Bt2", "Bt3"].forEach(function (id) {
+        document.getElementById(id).onclick = function () {
+            if (id === answers[current]) {
+               
+                current++;
+                if (current >= questions.length) {
+                    window.location.replace("index4.html");  
+                } else {
+                    ques.textContent = questions[current];    
+                }
+            } else {
+                window.location.replace("index5.html");      
+            }
+        };
+    });
+</script>
+
+<!--Khoi is GOAT...-->

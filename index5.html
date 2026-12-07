@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body {background-color: rgb(18,18,18);}
+</style>
+<body onload = "startCountdown()">
+    
+    <h1 class="heading2">Oopsies... That's Incorrect!</h1>
+    <p class="p0">You're now locked out. Try again in:</p>
+    <div>
+        <div><p id="timerdisp" class="p0">30 seconds</p></div>
+
+        <script>
+            function taketo3() {
+                location.replace("index3.html");
+            };
+
+            var timerLeft = 30;
+                var elem = document.getElementById('timerdisp');
+                var timerId = setInterval(countdown,1000) 
+                function countdown() {
+                if (timerLeft == -1) {
+                    clearTimeout(timerId);
+                    taketo3();
+                } else {
+                    elem.innerHTML= timerLeft + " seconds"; 
+                    timerLeft--;
+                }
+            }
+        </script>
+        <img src="nihilist=55.png" id="ha">
+    </div>
+   <p class="p1">hehe bum</p>
+</body>
+</html>

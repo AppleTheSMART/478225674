@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {background-color: rgb(18,18,18);}
+        #error2 { color: red; font-family: 'Times New Roman', Times, serif;
+        text-align: center;}
+    </style>
+</head>
+<body>
+
+    <h1 class="heading2">Solve this buddy</h1>
+    <p class="p1"> cmon we know ure smart u got this!!! </p>
+    <div><p class="p3"> little help: dont round up the answer, like at all.</p></div>
+
+    <img id="img1" src="Scary_Math3.png" alt=""> 
+
+    <form id="form2" onsubmit="verifyPassword2(); return false;">
+        
+        <input type="number"
+        placeholder="ANSWER HERE"
+        id="inpt"
+        style="
+            background-color: rgb(62, 62, 62);
+            color: black;
+            font-family: monospace;
+            font-size: 20px;
+        ">
+        
+        <!-- rlly? it worked 4 me even w enter-->
+        <input 
+        type="button"
+        value="Check"
+        id="chec"
+        style="background-color: rgb(80, 91, 81);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 17px;"
+        onclick="verifyPassword2()">
+    </form>
+    <p id="error2"></p>
+
+    <script>
+        let errorTimer;
+
+        function verifyPassword2() {
+            const enteredPassword = document.getElementById('inpt').value;
+            const secretCode = '67';
+            const nothing = '';
+            const error2 = document.getElementById('error2');
+
+            if (enteredPassword === secretCode) {
+                window.location.replace("index3.html");}
+                
+            else{
+                error2.textContent = 'I thought u were good at math';
+                clearTimeout(errorTimer);                       
+                errorTimer = setTimeout(() => {
+                    error2.textContent = '';
+                }, 2000);
+            }
+            if (enteredPassword === nothing) {
+                    error2.textContent = 'yo there nothin in here';
+                    clearTimeout(errorTimer);                       
+                    errorTimer = setTimeout(() => {
+                    error2.textContent = '';
+                }, 2000);}
+        }
+    </script>
+
+    <div><p class="p2"> i swear to everything good and green if u use chatgbb for this ure D.E.A.D. </p></div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background-color: rgb(18, 18, 18); }
+        #error { color: red; font-family: 'Times New Roman', Times, serif }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="heading">hello word</h1>
+        <form id="form1" onsubmit="verifyPassword(); return false;">
+            <p class="p0">verificare te peurum felem esse.</p>
+
+            <!-- passkey -->
+            <input
+                type="text"
+                id="pswd"
+                placeholder="ENTER PASSKEY"
+                style="
+                    background-color: rgb(62, 62, 62);
+                    color: black;
+                    font-family: 'Times New Roman', Times, serif;
+                    font-size: 20px;
+                "
+            >
+            
+         <!-- green verify button -->
+            <input
+                type="button"
+                value="Verifico"
+                id="verf"
+                style="background-color: rgb(80, 91, 81);
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-size: 17px;"
+                onclick="verifyPassword1()"
+            >
+            <p id="error"></p>
+        </form>
+    </div>
+
+    <script>
+        let errorTimer;
+
+        function verifyPassword1() {
+            const enteredPassword = document.getElementById('pswd').value;
+            const secretCode = 'APPLEKHOI';
+            const patryk = 'PATRYK';
+            const error = document.getElementById('error');
+
+            if (enteredPassword === secretCode) {
+                window.location.replace("index2.html");
+            } else {
+                error.textContent = 'UR A BUM HAVE A VIRUS';   
+                clearTimeout(errorTimer);                       
+                errorTimer = setTimeout(() => {
+                    error.textContent = '';                     
+                }, 2000);
+            }
+            if (enteredPassword === patryk) {
+               error.textContent = 'lol u thought this would work';   
+                clearTimeout(errorTimer);                       
+                errorTimer = setTimeout(() => {
+                    error.textContent = '';                     
+                }, 2000);}
+        }
+    </script>
+</body>
+</html>
+    </form> <!-- Hi bro can't believe u got here the passkey is 100% THEPACT-->
+    </div>
+
+    <div id="hint"> 
+        <a   href="https://www.tiktok.com/@petrikdaily/video/7715694381809814815?q=patryk&t=1796502464824">
+           <input 
+        type="button" 
+        name="hint" 
+        value="click for hint"
+       >  
+        </a>
+       
+    </div>
+    <P class="p2"> I suggest u go all caps</P>
+</body>
+</html>
